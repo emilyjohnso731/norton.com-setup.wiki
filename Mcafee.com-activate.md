@@ -1,0 +1,1 @@
+[Mcafee.com/activate](https://mcafee-mcafee.uk.com/) – mcafee is one of the overall PC security programming associations that have been working since years for demonstrating a defensive layer to the customers' data against all the online threats like disease strikes, spyware, malware and some more, that may hurt the individual and the master data of the customers.
